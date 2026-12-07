@@ -148,7 +148,7 @@ The interactive frontend in [`app.py`](app.py) features a dark Netflix Studio gl
 1. **📊 Executive Showcase** — Dynamic sidebar filters, 5 glassmorphic KPI cards, format donut, expansion timeline, format-to-rating sunburst, and a **Featured Catalog Shelf**.
 2. **🌍 Global & Format Shift** — Interactive world choropleth map, top-12 country format breakdown, annual TV share (%) trajectory, and Country Deep-Dive Spotlight.
 3. **🧠 Cluster Studio (12 AI Segments)** — Interactive 3,500-title 2D PCA cluster scatter map, model benchmark comparison, and segment playbook cards.
-4. **🎯 More Like This Engine** — Pick any of the 7,787 titles to generate Top-$N$ cosine-similarity recommendations with green `% Semantic Match` poster cards and CSV export.
+4. **🎯 More Like This Engine** — Pick any of the 7,787 titles to generate Top-N cosine-similarity recommendations with green `% Semantic Match` poster cards and CSV export.
 5. **🔮 Live Title Classifier** — Enter metadata for any unseen concept/acquisition (or load demo presets) to predict its cluster and surface the closest existing comps in real time.
 
 ---
