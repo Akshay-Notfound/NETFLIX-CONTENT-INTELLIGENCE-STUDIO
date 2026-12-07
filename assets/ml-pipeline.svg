@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B1B24"/>
+      <stop offset="100%" stop-color="#111116"/>
+    </linearGradient>
+    <style>
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -28; }
+      }
+      .flow {
+        stroke-dasharray: 8 6;
+        animation: dashFlow 1.4s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <rect width="1160" height="220" rx="16" fill="#0B0B0F" stroke="rgba(255,255,255,0.08)"/>
+  <text x="32" y="34" fill="#E50914" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1.8">END-TO-END UNSUPERVISED ML &amp; DEPLOYMENT ARCHITECTURE</text>
+
+  <!-- Connecting Animated Arrows -->
+  <line x1="205" y1="122" x2="245" y2="122" stroke="#E50914" stroke-width="2.5" class="flow"/>
+  <line x1="425" y1="122" x2="465" y2="122" stroke="#38BDF8" stroke-width="2.5" class="flow"/>
+  <line x1="645" y1="122" x2="685" y2="122" stroke="#A855F7" stroke-width="2.5" class="flow"/>
+  <line x1="865" y1="122" x2="905" y2="122" stroke="#46D369" stroke-width="2.5" class="flow"/>
+
+  <!-- Stage 1 -->
+  <rect x="25" y="64" width="180" height="118" rx="12" fill="url(#cardBg)" stroke="#E50914" stroke-width="1.5"/>
+  <text x="42" y="92" fill="#FF8A90" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800">01 • INGEST &amp; EDA</text>
+  <text x="42" y="118" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">7,787 Titles</text>
+  <text x="42" y="140" fill="#A1A1AA" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">15 UBM Charts</text>
+  <text x="42" y="158" fill="#A1A1AA" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">3 Hypothesis Tests</text>
+
+  <!-- Stage 2 -->
+  <rect x="245" y="64" width="180" height="118" rx="12" fill="url(#cardBg)" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="262" y="92" fill="#7DD3FC" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800">02 • 10-STEP NLP</text>
+  <text x="262" y="118" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Text Cleaning</text>
+  <text x="262" y="140" fill="#A1A1AA" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Contractions &amp; Lemma</text>
+  <text x="262" y="158" fill="#A1A1AA" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">TF-IDF (4,000 n-grams)</text>
+
+  <!-- Stage 3 -->
+  <rect x="465" y="64" width="180" height="118" rx="12" fill="url(#cardBg)" stroke="#A855F7" stroke-width="1.5"/>
+  <text x="482" y="92" fill="#D8B4FE" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800">03 • COMPRESSION</text>
+  <text x="482" y="118" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">TruncatedSVD</text>
+  <text x="482" y="140" fill="#A1A1AA" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">25 Latent Concepts</text>
+  <text x="482" y="158" fill="#A1A1AA" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">L2 Cosine Norm</text>
+
+  <!-- Stage 4 -->
+  <rect x="685" y="64" width="180" height="118" rx="12" fill="url(#cardBg)" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="702" y="92" fill="#FCD34D" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800">04 • CLUSTERING</text>
+  <text x="702" y="118" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">K-Means (k=12)</text>
+  <text x="702" y="140" fill="#A1A1AA" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">vs GMM &amp; Ward Agg.</text>
+  <text x="702" y="158" fill="#46D369" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Sil: 0.309 | CH: 823</text>
+
+  <!-- Stage 5 -->
+  <rect x="905" y="64" width="230" height="118" rx="12" fill="url(#cardBg)" stroke="#46D369" stroke-width="1.5"/>
+  <text x="922" y="92" fill="#86EFAC" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800">05 • STREAMLIT STUDIO</text>
+  <text x="922" y="118" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Live App &amp; Joblib</text>
+  <text x="922" y="140" fill="#A1A1AA" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">5 Interactive Dashboards</text>
+  <text x="922" y="158" fill="#A1A1AA" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Recommender + Classifier</text>
+</svg>
